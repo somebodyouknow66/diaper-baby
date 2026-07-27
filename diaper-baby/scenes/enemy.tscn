@@ -1,0 +1,73 @@
+[gd_scene format=3 uid="uid://diue12u37jx06"]
+
+[ext_resource type="Texture2D" uid="uid://f2wls1q4ciax" path="res://New Piskel.png" id="1_7p1mj"]
+[ext_resource type="Script" uid="uid://bykheyt2ddpny" path="res://scenes/enemy.gd" id="1_md0e3"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vd7e6"]
+atlas = ExtResource("1_7p1mj")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_x4gy6"]
+atlas = ExtResource("1_7p1mj")
+region = Rect2(64, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5a8vr"]
+atlas = ExtResource("1_7p1mj")
+region = Rect2(0, 64, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_i1m30"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vd7e6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_x4gy6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5a8vr")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 8.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_oa663"]
+size = Vector2(40.75, 27)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_enyll"]
+size = Vector2(41, 18)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_uvkwg"]
+size = Vector2(35, 9)
+
+[node name="enemy" type="CharacterBody2D" unique_id=1753176236]
+position = Vector2(532, 331)
+script = ExtResource("1_md0e3")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2054303896]
+texture_filter = 1
+position = Vector2(-8.199982, 17.80001)
+sprite_frames = SubResource("SpriteFrames_i1m30")
+autoplay = "default"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1124818499]
+position = Vector2(-2.375, 10.5)
+shape = SubResource("RectangleShape2D_oa663")
+
+[node name="side" type="Area2D" parent="." unique_id=1241843203]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="side" unique_id=1839838895]
+position = Vector2(-3.5, 15)
+shape = SubResource("RectangleShape2D_enyll")
+debug_color = Color(0.999016, 0, 0.13889822, 0.41960785)
+
+[node name="top" type="Area2D" parent="." unique_id=393543205]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="top" unique_id=1626450946]
+position = Vector2(-5.5, 0.5)
+shape = SubResource("RectangleShape2D_uvkwg")
+debug_color = Color(0.2068794, 0.6406934, 0, 0.41960785)
+
+[connection signal="body_entered" from="side" to="." method="_on_side_body_entered"]
+[connection signal="body_entered" from="top" to="." method="_on_top_body_entered"]
