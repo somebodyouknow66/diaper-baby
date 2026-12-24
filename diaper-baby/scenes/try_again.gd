@@ -15,5 +15,5 @@ func _process(delta: float) -> void:
 	pass
 
 func _on_start_pressed():
-	get_tree().change_scene_to_file("res://scenes/texture_rect.tscn")
+	get_tree().change_scene_to_file("res://scenes/main.tscn")
 	Score.score = 0

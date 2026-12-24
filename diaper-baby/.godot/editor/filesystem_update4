@@ -1,6 +1,4 @@
-res://scenes/character_body.tscn
-res://scenes/enemy.tscn
-res://scenes/main_menu.tscn
-res://scenes/texture_rect.tscn
-res://scenes/try_again.tscn
 res://scenes/main.tscn
+res://scenes/canvas_layer.gd
+res://scenes/player.gd
+res://scenes/traps.gd
