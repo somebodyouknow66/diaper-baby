@@ -262,7 +262,7 @@ animations = [{
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_uvkwg"]
-size = Vector2(25, 47)
+size = Vector2(14, 43)
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_o6xl0"]
 bg_color = Color(0, 0.6, 0.11347776, 0.34901962)
@@ -305,13 +305,14 @@ position_smoothing_speed = 6.5
 [node name="Sprite2D" type="AnimatedSprite2D" parent="Player" unique_id=504691308]
 texture_filter = 1
 position = Vector2(91, 198)
+scale = Vector2(0.8, 0.8)
 sprite_frames = SubResource("SpriteFrames_jy0m2")
 animation = &"idle"
 autoplay = "idle"
 frame_progress = 0.29574108
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Player" unique_id=192965049]
-position = Vector2(87.5, 197.5)
+position = Vector2(89, 195.5)
 shape = SubResource("RectangleShape2D_uvkwg")
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=930351624]
