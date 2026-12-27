@@ -4,3 +4,4 @@ res://scenes/player.gd
 res://scenes/enemy.tscn
 res://scenes/main_menu.tscn
 res://scenes/try_again.tscn
+res://scenes/character_body.gd
