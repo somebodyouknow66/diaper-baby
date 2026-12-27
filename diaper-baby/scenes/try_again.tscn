@@ -202,42 +202,6 @@ scale = Vector2(2.5, 2.5)
 tile_map_data = PackedByteArray("AAAAAA8AAAARAAUAAAABAA8AAAASAAQAAAACAA8AAAASAAQAAAADAA8AAAASAAQAAAAEAA8AAAASAAQAAAAFAA8AAAASAAQAAAAGAA8AAAASAAQAAAAHAA8AAAASAAQAAAAIAA8AAAASAAQAAAAJAA8AAAASAAQAAAAAABAAAAARAAUAAAABABAAAAASAAUAAAACABAAAAASAAUAAAADABAAAAASAAUAAAAEABAAAAASAAUAAAAFABAAAAASAAUAAAAGABAAAAASAAUAAAAHABAAAAASAAUAAAAIABAAAAASAAUAAAAJABAAAAASAAUAAAAKAA8AAAASAAQAAAALAA8AAAASAAQAAAAMAA8AAAASAAQAAAANAA8AAAASAAQAAAAOAA8AAAASAAQAAAAKABAAAAASAAUAAAALABAAAAASAAUAAAAMABAAAAASAAUAAAANABAAAAASAAUAAAAOABAAAAASAAUAAAAPABAAAAAHAAUAAAAQABAAAAAHAAUAAAARABAAAAAHAAUAAAASABAAAAAHAAUAAAATABAAAAAHAAUAAAAUABAAAAAHAAUAAAAVABAAAAAHAAUAAAAPAA8AAAAHAAQAAAAQAA8AAAAHAAQAAAARAA8AAAAHAAQAAAASAA8AAAAHAAQAAAATAA8AAAAHAAQAAAAUAA8AAAAHAAQAAAAVAA8AAAAHAAQAAAAWAA8AAAAHAAAAAAAWABAAAAAHAAEAAAAXAA8AAAAHAAAAAAAXABAAAAAHAAEAAAAYAA8AAAAHAAAAAAAYABAAAAAHAAEAAAAZAA8AAAAHAAAAAAAZABAAAAAHAAEAAAAaAA8AAAAHAAAAAAAaABAAAAAHAAEAAAAbAA8AAAAHAAAAAAAbABAAAAAHAAEAAAAcAA8AAAAIAAEAAAAcABAAAAAIAAEAAAAAAA4AAAARAAUAAAAAAA0AAAARAAUAAAAAAAwAAAARAAQAAAAbAA4AAAAGAAEAAAAcAAwAAAAIAAAAAAAcAA0AAAAIAAEAAAAcAA4AAAAIAAEAAAAbAAwAAAAGAAAAAAAbAA0AAAAGAAEAAAABAAwAAAATAAQAAAABAA0AAAATAAUAAAABAA4AAAASAAUAAAA=")
 tile_set = SubResource("TileSet_jy0m2")
 
-[node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=372540811]
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -286.0
-offset_top = -119.0
-offset_right = 396.0
-offset_bottom = 2.0
-grow_horizontal = 2
-grow_vertical = 2
-theme_override_colors/default_color = Color(0.27450982, 0.25882354, 0.36862746, 1)
-theme_override_fonts/normal_font = ExtResource("4_4ukpv")
-theme_override_font_sizes/normal_font_size = 125
-bbcode_enabled = true
-text = "Diaper Baby"
-
-[node name="RichTextLabel2" type="RichTextLabel" parent="." unique_id=1098855856]
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -284.0
-offset_top = -8.0
-offset_right = 366.0
-offset_bottom = 74.0
-grow_horizontal = 2
-grow_vertical = 2
-theme_override_colors/default_color = Color(0.27450982, 0.25882354, 0.36862746, 1)
-theme_override_fonts/normal_font = ExtResource("4_4ukpv")
-theme_override_font_sizes/normal_font_size = 45
-bbcode_enabled = true
-text = "ur diaper got loded! just kidding"
-
 [node name="CharacterBody2D" parent="." unique_id=1800382638 instance=ExtResource("5_jptgw")]
 position = Vector2(505, -96)
 
@@ -271,5 +235,54 @@ theme_override_fonts/font = ExtResource("4_4ukpv")
 theme_override_font_sizes/font_size = 25
 horizontal_alignment = 1
 vertical_alignment = 1
+
+[node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=785497560]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -286.0
+offset_top = -119.0
+offset_right = 396.0
+offset_bottom = 2.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset = Vector2(477, 6)
+theme_override_colors/default_color = Color(1, 0.4117647, 0.4509804, 1)
+theme_override_fonts/normal_font = ExtResource("4_4ukpv")
+theme_override_font_sizes/normal_font_size = 125
+bbcode_enabled = true
+text = "Diaper Baby"
+
+[node name="RichTextLabel3" type="RichTextLabel" parent="." unique_id=956703301]
+offset_left = 293.0
+offset_top = 323.0
+offset_right = 930.0
+offset_bottom = 405.0
+theme_override_colors/default_color = Color(0.24313726, 0.101960786, 0.078431375, 1)
+theme_override_fonts/normal_font = ExtResource("4_4ukpv")
+theme_override_font_sizes/normal_font_size = 45
+bbcode_enabled = true
+text = "uhmm.. what has the donut done"
+
+[node name="RichTextLabel2" type="RichTextLabel" parent="." unique_id=1674769601]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 324.00006
+offset_top = -130.99998
+offset_right = 385.00006
+offset_bottom = -49.0
+grow_horizontal = 2
+grow_vertical = 2
+rotation = 0.19901113
+theme_override_colors/default_color = Color(1, 0, 0.3913269, 1)
+theme_override_fonts/normal_font = ExtResource("4_4ukpv")
+theme_override_font_sizes/normal_font_size = 50
+bbcode_enabled = true
+text = "v2"
 
 [connection signal="pressed" from="start" to="." method="_on_start_pressed"]
