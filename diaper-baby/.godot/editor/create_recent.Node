@@ -1,5 +1,5 @@
 Area2D
-Node
 CollisionShape2D
+Node
 AnimatedSprite2D
 CharacterBody2D

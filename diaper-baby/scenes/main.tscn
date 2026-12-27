@@ -7,8 +7,7 @@
 [ext_resource type="Script" uid="uid://bmb5scehq7tsm" path="res://scenes/canvas_layer.gd" id="5_choun"]
 [ext_resource type="FontFile" uid="uid://dw75gkocinj6w" path="res://augiepixel.ttf" id="6_ya4ey"]
 [ext_resource type="Script" uid="uid://dybuom8oiyl14" path="res://scenes/traps.gd" id="7_o6xl0"]
-[ext_resource type="Script" uid="uid://bykheyt2ddpny" path="res://scenes/enemy.gd" id="8_85g3d"]
-[ext_resource type="Texture2D" uid="uid://bk3s1lkbir2a2" path="res://scenes/walking donut.png" id="9_choun"]
+[ext_resource type="PackedScene" uid="uid://diue12u37jx06" path="res://scenes/enemy.tscn" id="8_tipki"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_qm4kx"]
 texture = ExtResource("2_o6xl0")
@@ -275,45 +274,6 @@ bg_color = Color(0, 0.6, 0.11347776, 0.34901962)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_tefeu"]
 size = Vector2(117, 47)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_ya4ey"]
-atlas = ExtResource("9_choun")
-region = Rect2(0, 0, 62, 62)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_eb6dy"]
-atlas = ExtResource("9_choun")
-region = Rect2(62, 0, 62, 62)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_trceg"]
-atlas = ExtResource("9_choun")
-region = Rect2(124, 0, 62, 62)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_a8y0u"]
-atlas = ExtResource("9_choun")
-region = Rect2(186, 0, 62, 62)
-
-[sub_resource type="SpriteFrames" id="SpriteFrames_jkv2x"]
-animations = [{
-"frames": [{
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_ya4ey")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_eb6dy")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_trceg")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_a8y0u")
-}],
-"loop": 1,
-"name": &"default",
-"speed": 5.0
-}]
-
-[sub_resource type="CircleShape2D" id="CircleShape2D_aout7"]
-radius = 19.026299
-
 [node name="Node" type="Node" unique_id=1823285695]
 
 [node name="TextureRect2" type="TextureRect" parent="." unique_id=1843458231]
@@ -414,19 +374,23 @@ script = ExtResource("7_o6xl0")
 
 [node name="Enemies" type="Node" parent="." unique_id=89467646]
 
-[node name="Enemy" type="CharacterBody2D" parent="Enemies" unique_id=209443526]
-script = ExtResource("8_85g3d")
+[node name="Enemy" parent="Enemies" unique_id=1778405839 instance=ExtResource("8_tipki")]
+position = Vector2(-3, 3)
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Enemies/Enemy" unique_id=668883007]
-texture_filter = 1
-position = Vector2(303, 340)
-sprite_frames = SubResource("SpriteFrames_jkv2x")
-frame = 3
-frame_progress = 0.12996207
+[node name="Enemy6" parent="Enemies" unique_id=56949804 instance=ExtResource("8_tipki")]
+position = Vector2(1952, 263)
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Enemies/Enemy" unique_id=1440595802]
-position = Vector2(304, 331)
-shape = SubResource("CircleShape2D_aout7")
+[node name="Enemy2" parent="Enemies" unique_id=715978561 instance=ExtResource("8_tipki")]
+position = Vector2(1801, 262)
+
+[node name="Enemy3" parent="Enemies" unique_id=1365924644 instance=ExtResource("8_tipki")]
+position = Vector2(287, 191)
+
+[node name="Enemy4" parent="Enemies" unique_id=779776197 instance=ExtResource("8_tipki")]
+position = Vector2(1113, 262)
+
+[node name="Enemy5" parent="Enemies" unique_id=319710479 instance=ExtResource("8_tipki")]
+position = Vector2(945, 119)
 
 [connection signal="timeout" from="CanvasLayer/score/scoreTimer" to="CanvasLayer" method="_on_score_timer_timeout"]
 [connection signal="body_entered" from="Trap1" to="Player" method="_on_trap_1_body_entered"]

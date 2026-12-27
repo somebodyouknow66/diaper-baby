@@ -1,73 +1,71 @@
 [gd_scene format=3 uid="uid://diue12u37jx06"]
 
-[ext_resource type="Texture2D" uid="uid://f2wls1q4ciax" path="res://New Piskel.png" id="1_7p1mj"]
 [ext_resource type="Script" uid="uid://bykheyt2ddpny" path="res://scenes/enemy.gd" id="1_md0e3"]
+[ext_resource type="Texture2D" uid="uid://bk3s1lkbir2a2" path="res://scenes/walking donut.png" id="2_4ra3w"]
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_vd7e6"]
-atlas = ExtResource("1_7p1mj")
-region = Rect2(0, 0, 64, 64)
+[sub_resource type="AtlasTexture" id="AtlasTexture_ya4ey"]
+atlas = ExtResource("2_4ra3w")
+region = Rect2(0, 0, 62, 62)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_x4gy6"]
-atlas = ExtResource("1_7p1mj")
-region = Rect2(64, 0, 64, 64)
+[sub_resource type="AtlasTexture" id="AtlasTexture_eb6dy"]
+atlas = ExtResource("2_4ra3w")
+region = Rect2(62, 0, 62, 62)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_5a8vr"]
-atlas = ExtResource("1_7p1mj")
-region = Rect2(0, 64, 64, 64)
+[sub_resource type="AtlasTexture" id="AtlasTexture_trceg"]
+atlas = ExtResource("2_4ra3w")
+region = Rect2(124, 0, 62, 62)
 
-[sub_resource type="SpriteFrames" id="SpriteFrames_i1m30"]
+[sub_resource type="AtlasTexture" id="AtlasTexture_a8y0u"]
+atlas = ExtResource("2_4ra3w")
+region = Rect2(186, 0, 62, 62)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_jkv2x"]
 animations = [{
 "frames": [{
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_vd7e6")
+"texture": SubResource("AtlasTexture_ya4ey")
 }, {
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_x4gy6")
+"texture": SubResource("AtlasTexture_eb6dy")
 }, {
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_5a8vr")
+"texture": SubResource("AtlasTexture_trceg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_a8y0u")
 }],
 "loop": 1,
 "name": &"default",
-"speed": 8.0
+"speed": 5.0
 }]
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_oa663"]
-size = Vector2(40.75, 27)
+[sub_resource type="CircleShape2D" id="CircleShape2D_aout7"]
+radius = 19.026299
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_enyll"]
-size = Vector2(41, 18)
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_85g3d"]
+size = Vector2(55, 34)
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_uvkwg"]
-size = Vector2(35, 9)
-
-[node name="enemy" type="CharacterBody2D" unique_id=1753176236]
-position = Vector2(532, 331)
+[node name="Enemy" type="CharacterBody2D" unique_id=1778405839]
 script = ExtResource("1_md0e3")
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2054303896]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2005335042]
 texture_filter = 1
-position = Vector2(-8.199982, 17.80001)
-sprite_frames = SubResource("SpriteFrames_i1m30")
+position = Vector2(303, 340)
+sprite_frames = SubResource("SpriteFrames_jkv2x")
 autoplay = "default"
+frame = 3
+frame_progress = 0.12996207
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1124818499]
-position = Vector2(-2.375, 10.5)
-shape = SubResource("RectangleShape2D_oa663")
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=237085049]
+position = Vector2(304, 331)
+shape = SubResource("CircleShape2D_aout7")
 
-[node name="side" type="Area2D" parent="." unique_id=1241843203]
+[node name="EatingSide" type="Area2D" parent="." unique_id=413160094]
+position = Vector2(301, 335)
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="side" unique_id=1839838895]
-position = Vector2(-3.5, 15)
-shape = SubResource("RectangleShape2D_enyll")
-debug_color = Color(0.999016, 0, 0.13889822, 0.41960785)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="EatingSide" unique_id=289384218]
+position = Vector2(3.5, 7)
+shape = SubResource("RectangleShape2D_85g3d")
+debug_color = Color(1, 0, 0.22745098, 0.7176471)
 
-[node name="top" type="Area2D" parent="." unique_id=393543205]
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="top" unique_id=1626450946]
-position = Vector2(-5.5, 0.5)
-shape = SubResource("RectangleShape2D_uvkwg")
-debug_color = Color(0.2068794, 0.6406934, 0, 0.41960785)
-
-[connection signal="body_entered" from="side" to="." method="_on_side_body_entered"]
-[connection signal="body_entered" from="top" to="." method="_on_top_body_entered"]
+[connection signal="body_entered" from="EatingSide" to="." method="_on_eating_side_body_entered"]
