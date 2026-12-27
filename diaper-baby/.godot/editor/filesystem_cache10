@@ -1,5 +1,5 @@
 6d3b77f294a95ad2bb592a87da89201d
-::res://::1798081153
+::res://::1798350910
 augiepixel.ttf::FontFile::8771309470755198976::1797933923::1798040823::1::::<><><>0<>0<>45d4f898ed501db9cd1053c19a5038ca<>res://.godot/imported/augiepixel.ttf-30128bcab42af370b8bb2e3868e82086.fontdata::
 Blue.png::CompressedTexture2D::5446253335248404263::1797933923::1798040823::1::::<><><>0<>0<>5215c9b3b65b0bc77b11a97679990b69<>res://.godot/imported/Blue.png-99b845350a8b7cb68c6cc5bba6d44eeb.ctex::
 export_presets.cfg::TextFile::-1::1797933923::0::1::::<><><>0<>0<><>::
@@ -23,16 +23,19 @@ godot_super-wakatime.gd::GDScript::6277149880384411866::1798044657::0::1::::<>Ed
 plugin.cfg::TextFile::-1::1798044657::0::1::::<><><>0<>0<><>::
 README.md::TextFile::-1::1798044657::0::1::::<><><>0<>0<><>::
 utils.gd::GDScript::5251015809120159908::1798044657::0::1::::<>RefCounted<><>0<>0<><>::
-::res://scenes/::1798048267
-canvas_layer.gd::GDScript::3232604950743459100::1797933923::0::1::::<>CanvasLayer<><>0<>0<><>::
+::res://scenes/::1798352525
+canvas_layer.gd::GDScript::3232604950743459100::1798082342::0::1::::<>CanvasLayer<><>0<>0<><>::
 character_body.gd::GDScript::4242836572069949190::1797933923::0::1::::<>CharacterBody2D<><>0<>0<><>::
 character_body.tscn::PackedScene::4844560617641053731::1798040825::0::1::::<><><>0<>0<><>::uid://b6bipq74u3bw8::::res://New Piskel (6).png<>uid://b1pi5su53yoly::::res://scenes/character_body.gd
 enemy.gd::GDScript::4092030161814049398::1797933923::0::1::::<>CharacterBody2D<><>0<>0<><>::
 enemy.tscn::PackedScene::7762351104219228949::1798040825::0::1::::<><><>0<>0<><>::uid://f2wls1q4ciax::::res://New Piskel.png<>uid://bykheyt2ddpny::::res://scenes/enemy.gd
-main.tscn::PackedScene::1859217046010603822::1798048113::0::1::::<><><>0<>0<><>::uid://7375jnjw3nll::::res://tilemap-backgrounds_packed.png<>uid://coi1nvyho3hk0::::res://Terrain (16x16).png<>uid://b1pi5su53yoly::::res://scenes/character_body.gd<>uid://b6bipq74u3bw8::::res://New Piskel (6).png<>uid://bmb5scehq7tsm::::res://scenes/canvas_layer.gd<>uid://dw75gkocinj6w::::res://augiepixel.ttf
+main.tscn::PackedScene::1859217046010603822::1798084712::0::1::::<><><>0<>0<><>::uid://7375jnjw3nll::::res://tilemap-backgrounds_packed.png<>uid://coi1nvyho3hk0::::res://Terrain (16x16).png<>uid://cvug48acahty5::::res://scenes/player.gd<>uid://b6bipq74u3bw8::::res://New Piskel (6).png<>uid://bmb5scehq7tsm::::res://scenes/canvas_layer.gd<>uid://dw75gkocinj6w::::res://augiepixel.ttf<>uid://dybuom8oiyl14::::res://scenes/traps.gd
 main_menu.gd::GDScript::3236498921853998385::1798048253::0::1::::<>Node<><>0<>0<><>::
 main_menu.tscn::PackedScene::2619351859203808417::1798048267::0::1::::<><><>0<>0<><>::uid://bmd1wua77uhhh::::res://scenes/main_menu.gd<>uid://7375jnjw3nll::::res://tilemap-backgrounds_packed.png<>uid://coi1nvyho3hk0::::res://Terrain (16x16).png<>uid://dw75gkocinj6w::::res://augiepixel.ttf<>uid://cba0g8v4d4ea2::::res://scenes/character_body.tscn
+player.gd::GDScript::6288512462207642002::1798084621::0::1::::<>CharacterBody2D<><>0<>0<><>::
 score.gd::GDScript::3440930913065107527::1797933923::0::1::::<>Node<><>0<>0<><>::
 timer.gd::GDScript::1300743299973848251::1797933923::0::1::::<>Node<><>0<>0<><>::
+traps.gd::GDScript::8847098699022628989::1798084468::0::1::::<>Node<><>0<>0<><>::
 try_again.gd::GDScript::7008960086336077150::1798048267::0::1::::<>Node<><>0<>0<><>::
 try_again.tscn::PackedScene::4193966729065351450::1798040829::0::1::::<><><>0<>0<><>::uid://c64gswgga3g6i::::res://scenes/try_again.gd<>uid://7375jnjw3nll::::res://tilemap-backgrounds_packed.png<>uid://coi1nvyho3hk0::::res://Terrain (16x16).png<>uid://dw75gkocinj6w::::res://augiepixel.ttf<>uid://cba0g8v4d4ea2::::res://scenes/character_body.tscn
+walking donut.png::CompressedTexture2D::3147251626960143535::1798352525::1798352526::1::::<><><>0<>0<>34cfad04eb5d445d860df5a878d8c656<>res://.godot/imported/walking donut.png-ccedbe48dd263645172b21eabe825cad.ctex::
