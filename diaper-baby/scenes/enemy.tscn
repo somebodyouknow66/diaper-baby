@@ -43,7 +43,7 @@ animations = [{
 radius = 19.026299
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_85g3d"]
-size = Vector2(55, 34)
+size = Vector2(55, 53)
 
 [node name="Enemy" type="CharacterBody2D" unique_id=1778405839]
 script = ExtResource("1_md0e3")
@@ -64,7 +64,7 @@ shape = SubResource("CircleShape2D_aout7")
 position = Vector2(301, 335)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="EatingSide" unique_id=289384218]
-position = Vector2(3.5, 7)
+position = Vector2(3.5, -2.5)
 shape = SubResource("RectangleShape2D_85g3d")
 debug_color = Color(1, 0, 0.22745098, 0.7176471)
 

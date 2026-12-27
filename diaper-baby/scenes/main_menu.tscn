@@ -5,6 +5,7 @@
 [ext_resource type="Texture2D" uid="uid://coi1nvyho3hk0" path="res://Terrain (16x16).png" id="2_8ln24"]
 [ext_resource type="FontFile" uid="uid://dw75gkocinj6w" path="res://augiepixel.ttf" id="2_wu84c"]
 [ext_resource type="PackedScene" uid="uid://cba0g8v4d4ea2" path="res://scenes/character_body.tscn" id="3_bqqt6"]
+[ext_resource type="Texture2D" uid="uid://bk3s1lkbir2a2" path="res://scenes/walking donut.png" id="6_rtw2f"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_rtw2f"]
 texture = ExtResource("2_8ln24")
@@ -184,6 +185,42 @@ texture = ExtResource("2_8ln24")
 physics_layer_0/collision_layer = 1
 sources/0 = SubResource("TileSetAtlasSource_rtw2f")
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_ya4ey"]
+atlas = ExtResource("6_rtw2f")
+region = Rect2(0, 0, 62, 62)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_eb6dy"]
+atlas = ExtResource("6_rtw2f")
+region = Rect2(62, 0, 62, 62)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_trceg"]
+atlas = ExtResource("6_rtw2f")
+region = Rect2(124, 0, 62, 62)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a8y0u"]
+atlas = ExtResource("6_rtw2f")
+region = Rect2(186, 0, 62, 62)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_oa1go"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ya4ey")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_eb6dy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_trceg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_a8y0u")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
 [node name="MainMenu" type="Node" unique_id=2103226373]
 script = ExtResource("1_8ln24")
 
@@ -214,11 +251,23 @@ offset_right = 396.0
 offset_bottom = 2.0
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_colors/default_color = Color(0.27450982, 0.25882354, 0.36862746, 1)
+pivot_offset = Vector2(477, 6)
+theme_override_colors/default_color = Color(1, 0.4117647, 0.4509804, 1)
 theme_override_fonts/normal_font = ExtResource("2_wu84c")
 theme_override_font_sizes/normal_font_size = 125
 bbcode_enabled = true
 text = "Diaper Baby"
+
+[node name="RichTextLabel3" type="RichTextLabel" parent="." unique_id=244761483]
+offset_left = 383.0
+offset_top = 316.0
+offset_right = 803.0
+offset_bottom = 398.0
+theme_override_colors/default_color = Color(0.27450982, 0.25882354, 0.36862746, 1)
+theme_override_fonts/normal_font = ExtResource("2_wu84c")
+theme_override_font_sizes/normal_font_size = 45
+bbcode_enabled = true
+text = " beware of the donuts"
 
 [node name="RichTextLabel2" type="RichTextLabel" parent="." unique_id=1098855856]
 anchors_preset = 8
@@ -226,20 +275,21 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -164.0
-offset_top = -8.0
-offset_right = 227.0
-offset_bottom = 74.0
+offset_left = 324.00006
+offset_top = -130.99998
+offset_right = 385.00006
+offset_bottom = -49.0
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_colors/default_color = Color(0.27450982, 0.25882354, 0.36862746, 1)
+rotation = 0.19901113
+theme_override_colors/default_color = Color(1, 0, 0.3913269, 1)
 theme_override_fonts/normal_font = ExtResource("2_wu84c")
-theme_override_font_sizes/normal_font_size = 45
+theme_override_font_sizes/normal_font_size = 50
 bbcode_enabled = true
-text = "The floor is slippery"
+text = "v2"
 
 [node name="CharacterBody2D" parent="." unique_id=1800382638 instance=ExtResource("3_bqqt6")]
-position = Vector2(505, -96)
+position = Vector2(61, -16)
 
 [node name="start" type="Button" parent="." unique_id=1533262573]
 offset_left = 443.0
@@ -249,5 +299,11 @@ offset_bottom = 462.0
 theme_override_fonts/font = ExtResource("2_wu84c")
 theme_override_font_sizes/font_size = 34
 text = "Start Game"
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1321657299]
+texture_filter = 1
+position = Vector2(817, 342)
+sprite_frames = SubResource("SpriteFrames_oa1go")
+autoplay = "default"
 
 [connection signal="pressed" from="start" to="." method="_on_start_pressed"]
